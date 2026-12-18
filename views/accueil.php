@@ -60,13 +60,12 @@ $dateJour = $dateJour ?? '2026-03-02';
             <input type="text" name="client" value="<?= $e($saisie['client'] ?? '') ?>">
         </label>
         <label>Menu
-            <select name="menu">
+            <input type="text" name="menu" list="menus" value="<?= $e($saisie['menu'] ?? ($menus[0]['code'] ?? '')) ?>">
+            <datalist id="menus">
                 <?php foreach ($menus as $menu): ?>
-                    <option value="<?= $e($menu['code']) ?>" <?= ($saisie['menu'] ?? '') === $menu['code'] ? 'selected' : '' ?>>
-                        <?= $e($menu['libelle']) ?> (<?= $ariary($menu['prix']) ?>)
-                    </option>
+                    <option value="<?= $e($menu['code']) ?>"><?= $e($menu['libelle']) ?> (<?= $ariary($menu['prix']) ?>)</option>
                 <?php endforeach; ?>
-            </select>
+            </datalist>
         </label>
         <label>Couverts par jour
             <input type="text" name="couverts" value="<?= $e($saisie['couverts'] ?? '') ?>">
