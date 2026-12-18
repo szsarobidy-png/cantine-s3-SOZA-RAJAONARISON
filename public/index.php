@@ -144,7 +144,9 @@ Flight::route('POST /reserver', function () {
 
     // R5-R7 : base, majoration éventuelle, remise éventuelle, puis arrondi supérieur.
     $repas = $couverts * $duree;
-    $montant = $repas * (int) $prixCouvert;
+    $prixUnitaire = (int) $prixCouvert;
+    $montant = $repas * $prixUnitaire;
+
     if ($ecart >= 2 && $ecart <= 4) {
         $montant += intdiv($montant * 10, 100);
     }
