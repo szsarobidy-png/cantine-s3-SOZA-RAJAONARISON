@@ -26,3 +26,4 @@ Une ligne par tâche (ou par correction importante).
 ## Apprentissages
 
 (Deux ou trois phrases : une notion maintenant comprise, une erreur à ne plus faire.)
+J'ai compris comment isoler une règle métier dans une classe dédiée (`src/Disponibilite.php`) tout en respectant l'ordre des controles et les requetes preparees PDO. Je ne commettrai plus de doublon de route dans `public/index.php` et je verifierai souvent `git remote -v` avec mon binome avant de push.
