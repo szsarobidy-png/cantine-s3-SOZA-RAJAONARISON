@@ -4,10 +4,10 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|RAJAONARISON Timoty Alexy Hoerson|5016|timotyalexy-lgtm|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A |SOZA Sombiniaina Andry Sarobidy | ETU4680 | szsarobidy-png |
+| Étudiant B |RAJAONARISON Timoty Alexy Hoerson | ETU5016 |timotyalexy-lgtm |
 
-Adresse du dépôt public : https://github.com/szsarobidy-png/cantine.git
+Adresse du dépôt public : https://github.com/szsarobidy-png/cantine-s3-SOZA-RAJAONARISON.git
 
 ---
 
