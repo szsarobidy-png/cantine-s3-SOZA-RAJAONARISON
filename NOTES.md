@@ -88,12 +88,12 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 1
 
-1. 
-2. 
-3. 
+1. Les contrôles du navigateur facilitent la saisie, mais ils ne garantissent pas que les données reçues par le serveur sont correctes. Un utilisateur peut modifier le formulaire ou envoyer directement une requête HTTP. Il faut donc toujours vérifier les données côté serveur avant de les enregistrer.
+2. Cette règle est appliquée lors du calcul du nombre de couverts déjà réservés : seules les réservations confirmées doivent être prises en compte. Si on oubliait cette condition, les réservations annulées continueraient à occuper des places fictivement. Mme Hanta pourrait alors voir une réservation refusée alors qu'il reste réellement de la disponibilité.
+3. Un ordre fixe permet d'obtenir des résultats cohérents et prévisibles. Par exemple, une réservation avec un nom vide et un nombre de couverts égal à zéro viole plusieurs règles. Si R1 est vérifiée avant R2, le message affiché sera celui correspondant à R1.
 
 ### Niveau 2
 
-1. 
-2. 
-3. 
+1. On utilise des nombres entiers pour éviter les erreurs de précision des nombres à virgule flottante. En PHP, `0.1 + 0.2 == 0.3` renvoie `false`, car certains nombres décimaux ne peuvent pas être représentés exactement en mémoire. En travaillant avec des entiers en Ariary, les calculs financiers sont plus fiables.
+2. On conserve la réservation en changeant son statut en "annulée" afin de garder un historique. Si on supprimait la ligne, on perdrait notamment les informations sur la réservation initiale et les informations concernant son annulation, comme la date d'annulation et le montant remboursé.
+3. Passer la date du jour en paramètre permet de contrôler la date utilisée par le programme. Cela présente deux avantages : les tests donnent toujours les mêmes résultats, quelle que soit la date réelle, et on peut facilement tester différents scénarios en simulant différentes dates sans modifier l'horloge du serveur.
