@@ -236,4 +236,8 @@ Flight::route('POST /annuler/@id', function (string $id) {
     rendreAccueil($pdo, $message, 'succes', [], $dateJour);
 });
 
+Flight::route('POST /reserver', function() {
+    
+});
+
 Flight::start();
