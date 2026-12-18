@@ -3,11 +3,11 @@
 ## Le binôme
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
-|---|---|---|---|
+|---|RAJAONARISON Timoty Alexy Hoerson|5016|timotyalexy-lgtm|
 | Étudiant A | | ETU | |
 | Étudiant B | | ETU | |
 
-Adresse du dépôt public : 
+Adresse du dépôt public : https://github.com/szsarobidy-png/cantine.git
 
 ---
 
